@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iconcards</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: linear-gradient(190deg,#e3d6d3f6,#0383f4f9);
+    }
+    .iconcards{
+        
+        max-width: 700px;
+        width: 90%;
+        text-align: center;
+    }
+    .iconcards h2{
+        margin-bottom: 10px;
+        text-transform: uppercase;
+    }
+    .icon-cards{
+        display: flex;
+       justify-content: center;
+        align-items: center;
+        gap: 20px;
+        
+    
+    }
+    .icon-cards:hover{
+        transform: translateX(-5px);
+    }
+   .icon-card{
+    background-color: white;
+    padding: 10px;
+    overflow: hidden;
+    border: 2px solid black;
+    
+   } 
+   .icon-card i{
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+    color: black;
+   }
+   .icon-card h3{
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+   }
+   .icon-card p{
+    margin-bottom: 10px;
+    padding: 10px;
+    text-transform: capitalize;
+    font-size: 15px;
+    font-style: inherit;
+   }
+   .icon-card button{
+    width: 100px;
+    border: none;
+    padding: 7px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+     }
+     .icon-card button:hover{
+        transform: scale(1.1);
+        background-color: black;
+     }
+   @media screen and (max-width: 600px){
+    .icon-cards{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        background-color: aqua;
+    }
+   }
+</style>
+</head>
+<body>
+    <section class="iconcards">
+        <h2>responsive cards css</h2>
+        <div class="icon-cards">
+            <div class="icon-card">
+               <a href="https://twitter.com"><i class="fa-brands fa-twitter"></i></a>
+                <h3>twitter</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                     rem quisquam corrupti!</p>
+
+                     <button type="button">Read More</button>
+            </div>
+            <div class="icon-card">
+                <a href="https://instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                <h3>instagram</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                     rem quisquam corrupti!</p>
+
+                     <button type="button">Read More</button>
+            </div>
+            <div class="icon-card">
+               <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+                <h3>youtube</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                     rem quisquam corrupti!</p>
+
+                     <button type="button">Read More</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
